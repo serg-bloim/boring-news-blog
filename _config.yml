@@ -1,0 +1,20 @@
+title: boring_news
+description: Notes on building a news feed with no clickbait, no emotional bait and no padding.
+url: https://serg-bloim.github.io
+baseurl: /boring-news-blog
+theme: minima
+minima:
+  skin: auto
+  social_links:
+    github: serg-bloim
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+show_excerpts: true
+header_pages:
+  - about.md
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - CHECKLIST.md
